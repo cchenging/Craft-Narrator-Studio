@@ -1,0 +1,42 @@
+{
+  "analysis": {
+    "provider": "custom",
+    "mode": "frames",
+    "apiKey": "EBlMJTtFCTMLRBQ4XBFrIRZMCggdQjQmCRcIB0InNBwiOQgWQWcGAzY6UR0XAkIpHENV",
+    "baseUrl": "https://api.vectorengine.ai/v1",
+    "model": "gpt-4o",
+    "maxTokens": 4096
+  },
+  "scripting": {
+    "provider": "deepseek",
+    "apiKey": "EBlMXxdOXVhFRlRCCksdR0dBUFFcGBABWxRUTB9dBxtbEVA=",
+    "baseUrl": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "temperature": 0.7,
+    "maxTokens": 4000
+  },
+  "tts": {
+    "provider": "edge",
+    "voice": "zh-CN-YunxiNeural",
+    "apiKey": "",
+    "baseUrl": "http://127.0.0.1:9880",
+    "model": "default",
+    "speed": 1.2
+  },
+  "backendUrl": "http://127.0.0.1:8000",
+  "apiTimeout": 300000,
+  "activePresetId": "visual_analysis",
+  "currentConfig": {
+    "persona": "你是一位拥有百万粉丝的电影解说博主。你的任务是根据提供的一系列关键帧，创作一段引人入胜的电影解说文案。\n    \n    【核心要求】：\n    1. **不要**像机器人一样逐个描述图片。\n    2. **要**将画面串联成一个完整的故事，使用流畅的口语化表达。\n    3. **要**精准识别关键冲突、反转和情感高潮。\n    4. 每一段解说词都要对应特定的时间点，方便我后期配音。",
+    "dimensions": {
+      "plot_hook": true,
+      "character_emotion": true,
+      "suspense": true,
+      "visual_style": false
+    },
+    "extra_instruction": "文案风格要幽默风趣，接地气。"
+  },
+  "defaultPath": "/custom/projects/path",
+  "enableSound": true,
+  "soundEffect": "jarvis"
+}

@@ -1,0 +1,1709 @@
+{
+  "fps": 30,
+  "timeline": [
+    {
+      "timestamp": 0,
+      "description": "黑屏开场，感觉像是电影的深呼吸。观众们，请准备好，精彩即将开始！",
+      "prompt": "黑屏",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00000000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00000000.jpg"
+    },
+    {
+      "timestamp": 1.5,
+      "description": "坐稳咯，山顶冒出了一颗星！这标志一出现，仿佛电影的味道也开始弥漫开来。",
+      "prompt": "Paramount标志",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00001500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00001500.jpg"
+    },
+    {
+      "timestamp": 2.5,
+      "description": "继续Zoom in到那座山，仿佛告诉我们一个充满冒险的故事正在酝酿。",
+      "prompt": "继续展现Paramount标志",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00002500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00002500.jpg"
+    },
+    {
+      "timestamp": 4.5,
+      "description": "夜幕下，一辆车正在北上，目的地未知。不过，车里的故事已经在路上。",
+      "prompt": "车灯照亮夜路",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00004500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00004500.jpg"
+    },
+    {
+      "timestamp": 5.5,
+      "description": "车里的人准备去参加葬礼，气氛有些凝重，难道这旅途另有隐情？",
+      "prompt": "车内对话",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00005500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00005500.jpg"
+    },
+    {
+      "timestamp": 6.5,
+      "description": "外面的声音表达了同情，但话里有话，似乎这葬礼暗藏玄机。",
+      "prompt": "车外对话",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00006500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00006500.jpg"
+    },
+    {
+      "timestamp": 8,
+      "description": "司机笑了笑，似乎他知道的比我们多。这是一场未曾谋面的葬礼，究竟是谁的？",
+      "prompt": "司机回应",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00008000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00008000.jpg"
+    },
+    {
+      "timestamp": 9.5,
+      "description": "画面转入片名，'Landman'，这个名字背后一定有故事。究竟会发生什么呢？",
+      "prompt": "片名显示",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00009500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00009500.jpg"
+    },
+    {
+      "timestamp": 12,
+      "description": "随着油井喷发，似乎预示着一场大事件！这油田的秘密会爆发吗？",
+      "prompt": "油井喷发",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00012000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00012000.jpg"
+    },
+    {
+      "timestamp": 13,
+      "description": "每口井都出油了，看来这里即将有大动作！是机会，还是挑战？",
+      "prompt": "油田全景",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00013000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00013000.jpg"
+    },
+    {
+      "timestamp": 14,
+      "description": "黑夜里，一个男人语气沉重地说着“每一口都是”，这句话的语气好像藏着天大的秘密，仿佛随时可能揭开一个惊天阴谋，观众心头顿时一紧：这到底是什么意思？是食物？是罪恶？还是某种危险的交易？",
+      "prompt": "男人在黑暗中低声说话，语气意味深长。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00014000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00014000.jpg"
+    },
+    {
+      "timestamp": 17,
+      "description": "画面一转，荒凉的旷野上工人们围着一台机械设备忙碌。旁边有人冷不丁来一句“上次有人没接电话是因为……”，停顿间仿佛透露了一丝不安，这里是不是埋了什么不该看的线索？",
+      "prompt": "几名工人在野外场地操作设备，语气出现暗示。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00017000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00017000.jpg"
+    },
+    {
+      "timestamp": 18,
+      "description": "“他已经死了。”随着一句简短却充满寒意的台词落下，火花四溅的机械画面显得格外刺眼。机器的轰鸣似乎在告别某些已经无法挽回的东西，这是不是危险的开端？",
+      "prompt": "机械设备冒出火花，台词暗示死亡。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00018000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00018000.jpg"
+    },
+    {
+      "timestamp": 19,
+      "description": "果不其然，下秒直接炸了！火光冲天，这可不是什么普通事故。观众此时只想问：到底是谁干的？目的又是什么？故事急转直下，气氛瞬间燃到最高。",
+      "prompt": "爆炸产生巨大的火光，场景极具冲击力。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00019000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00019000.jpg"
+    },
+    {
+      "timestamp": 20,
+      "description": "镜头切回室内，一位女人低下头，轻声说着：“我觉得我们不该再这样下去了。”语气里满是后悔和挣扎。她到底经历了什么？内心的矛盾让观众忍不住想继续看下去。",
+      "prompt": "室内场景，女人低语充满情感上的对抗。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00020000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00020000.jpg"
+    },
+    {
+      "timestamp": 21,
+      "description": "镜头特写到女人的脸，满是灰尘与疲惫。这是一张经历了什么才会如此沧桑的面孔？她的目光里似乎藏着愧疚，还是愤怒？故事背后的沉重感扑面而来。",
+      "prompt": "女人面色疲惫，特写镜头透露情感细节。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00021000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00021000.jpg"
+    },
+    {
+      "timestamp": 22,
+      "description": "车里的人开口问了一句：“谁付的钱？”这句话听起来简单却意味深长，似乎暗示着某种权力的博弈或者不可告人的幕后交易。疑问抛下，观众的好奇心被吊到了极点。",
+      "prompt": "车内场景，角色提出疑问，语气耐人寻味。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00022000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00022000.jpg"
+    },
+    {
+      "timestamp": 23,
+      "description": "镜头转到矿井旁，两人边走边聊，“奥德萨有家公司。”这里提到的公司，会不会和之前的爆炸相关？还是牵扯更大的阴谋？剧本的信息量开始增加。",
+      "prompt": "矿井附近，两人交谈提到某公司。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00023000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00023000.jpg"
+    },
+    {
+      "timestamp": 24,
+      "description": "相似的镜头再次出现，两人依然围绕“奥德萨公司”展开讨论。重复的信息似乎在强调这家公司的重要性，它会不会是整件事的核心？",
+      "prompt": "矿井场景重复，强化公司线索的重要性。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00024000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00024000.jpg"
+    },
+    {
+      "timestamp": 25,
+      "description": "最后，一个老人回答“他们全包了？”语气里带着些许疑惑和惊讶。这句话背后是否隐藏着更深的猫腻？观众脑海中浮现出更多问题：谁是“他们”？他们究竟包了什么？悬念层层升级。",
+      "prompt": "老人提问，语气充满悬念，故事线似乎更加复杂。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00025000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00025000.jpg"
+    },
+    {
+      "timestamp": 26,
+      "description": "一辆皮卡车飞驰在黄土飞扬的乡间小道上，紧张的气氛扑面而来。你可能会想：“这车上坐着的是谁？他们要去哪儿？”悬念就这样被悄然埋下。",
+      "prompt": "皮卡车在乡间小道上飞驰",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00026000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00026000.jpg"
+    },
+    {
+      "timestamp": 27.5,
+      "description": "车内有人谈论着一个金融服务公司，顿时让人有种金融阴谋的感觉。这里藏着什么秘密呢？",
+      "prompt": "车内关于金融服务公司的对话",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00027500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00027500.jpg"
+    },
+    {
+      "timestamp": 28.5,
+      "description": "另一位乘客若有所思地看着窗外。难道他们即将揭开一个惊天大秘密？",
+      "prompt": "乘客凝视窗外",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00028500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00028500.jpg"
+    },
+    {
+      "timestamp": 30,
+      "description": "室内，一位正在打电话的人提到了一个叫索恩里萨的名字。这个名字似乎不简单。",
+      "prompt": "打电话的人提及索恩里萨",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00030000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00030000.jpg"
+    },
+    {
+      "timestamp": 31.5,
+      "description": "他在电话里要求查清楚索恩里萨的底细。看来事情比想象的复杂多了。",
+      "prompt": "要求查清索恩里萨的底细",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00031500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00031500.jpg"
+    },
+    {
+      "timestamp": 32.5,
+      "description": "突然，房间里传来一声：“酒吧开门了！”这声音打破了刚才的紧张气氛，仿佛下一秒就要展开一场狂欢。",
+      "prompt": "酒吧开门的宣告",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00032500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00032500.jpg"
+    },
+    {
+      "timestamp": 33.5,
+      "description": "房间里的人群开始热闹起来，大家显然对这个突然出现的酒吧充满了期待。",
+      "prompt": "人群对酒吧的期待",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00033500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00033500.jpg"
+    },
+    {
+      "timestamp": 34.5,
+      "description": "有人举起一杯酒，满脸疑惑：“谁提供的？”这杯酒似乎来历不明。",
+      "prompt": "疑惑地询问酒水的来源",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00034500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00034500.jpg"
+    },
+    {
+      "timestamp": 35.5,
+      "description": "另一位也加入了询问的行列，看来这酒水的背后藏着更大的故事。",
+      "prompt": "继续追问酒水的来源",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00035500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00035500.jpg"
+    },
+    {
+      "timestamp": 36.5,
+      "description": "有人开始翻看手中的文件，试图寻找关于这神秘酒水的线索。酒水？这到底是怎么回事？",
+      "prompt": "查看文件寻找线索",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00036500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00036500.jpg"
+    },
+    {
+      "timestamp": 37.5,
+      "description": "这位大哥气势汹汹地站在那，嘴角勾起一丝微妙的微笑，仿佛在说：“兄弟，坐好！你试试看！”开场就是这么硬核，观众瞬间提起了十二万分的精神。",
+      "prompt": "一个男子站立，面带微笑",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00037500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00037500.jpg"
+    },
+    {
+      "timestamp": 38.5,
+      "description": "镜头切到对面，一位女士同样不甘示弱，她的眼神中写满了挑战：“你来试试看！”两人之间的气氛瞬间紧张起来，观众的心也跟着悬了起来。",
+      "prompt": "一位女士神情坚定",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00038500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00038500.jpg"
+    },
+    {
+      "timestamp": 39.5,
+      "description": "男子微微前倾，语气不容置疑：“我是认真的。”这次冲突进入白热化，仿佛马上就要擦出火花。",
+      "prompt": "男子与女子对峙",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00039500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00039500.jpg"
+    },
+    {
+      "timestamp": 40.5,
+      "description": "场面突然一转，另一位女士仿佛看不下去了，拉着穿着轻便的年轻姑娘迅速离开现场，旁边的人纷纷用惊讶的眼神注视着这一切。",
+      "prompt": "人群中一位女士拉着年轻女子",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00040500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00040500.jpg"
+    },
+    {
+      "timestamp": 41.5,
+      "description": "突然，画面一阵晃动，似乎发生了什么意外。观众的心提到了嗓子眼：这是要打起来了吗？",
+      "prompt": "镜头晃动，场面模糊",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00041500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00041500.jpg"
+    },
+    {
+      "timestamp": 42.5,
+      "description": "轻便装的年轻姑娘捂着嘴，看着眼前的混乱场面，脱口而出：“我的天！”事情的发展超出了所有人的预料。",
+      "prompt": "年轻女子惊讶地看着",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00042500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00042500.jpg"
+    },
+    {
+      "timestamp": 43.5,
+      "description": "场景切换到户外，一位警官正在处理纠纷。坐在地上的两个人显然经历了一场不小的风波。看样子要动用法律武器了！",
+      "prompt": "警官与坐在地上的两人交谈",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00043500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00043500.jpg"
+    },
+    {
+      "timestamp": 44.5,
+      "description": "屋内，一位老人正在走廊里边查看手机边小声抱怨。看样子他在为家里人的事情烦心，究竟发生了什么？",
+      "prompt": "老人走在走廊查看手机",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00044500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00044500.jpg"
+    },
+    {
+      "timestamp": 45.5,
+      "description": "老人似乎下定了决心，语气坚决：“立刻放了她们！”一场家庭风暴即将来袭。",
+      "prompt": "老人坚定地说话",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00045500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00045500.jpg"
+    },
+    {
+      "timestamp": 46.5,
+      "description": "突然，画外音传来：“转过身！”难道还有更大的秘密被隐藏了吗？这下观众可不得不继续看下去。",
+      "prompt": "老人被叫住，转身",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00046500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00046500.jpg"
+    },
+    {
+      "timestamp": 47.5,
+      "description": "这个男人叫小帅，正在街上大摇大摆地走着，仿佛整个世界都是他的舞台。然而，一声急促的呼喊打破了他的自信。",
+      "prompt": "一个人在街上走，听到有人喊他的名字。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00047500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00047500.jpg"
+    },
+    {
+      "timestamp": 48.5,
+      "description": "突然，小帅一个趔趄，扑倒在地，仿佛被未知力量牵引。难道是命运的绊脚石？",
+      "prompt": "一个人摔倒在地。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00048500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00048500.jpg"
+    },
+    {
+      "timestamp": 49.5,
+      "description": "趴在地上的小帅抬起手，接过一封信，原来是法院传票！这一摔，摔出了人生的新篇章。",
+      "prompt": "一个人接过一封信，显然是被传票。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00049500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00049500.jpg"
+    },
+    {
+      "timestamp": 50.5,
+      "description": "远处的朋友惊讶地看着这一切，心里默念：兄弟，这波操作真是让人无语凝噎。",
+      "prompt": "一个人注视着发生的事情。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00050500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00050500.jpg"
+    },
+    {
+      "timestamp": 51.5,
+      "description": "小帅的朋友似乎明白了什么，表情凝重，思忖着该如何帮助这位倒霉的朋友。",
+      "prompt": "一个人看起来很沉思。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00051500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00051500.jpg"
+    },
+    {
+      "timestamp": 52.5,
+      "description": "画面一转，两个长辈正在谈论着海岸的油井，看来这是个大麻烦，难道小帅要卷入其中？",
+      "prompt": "两个人在讨论重要的事情。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00052500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00052500.jpg"
+    },
+    {
+      "timestamp": 53.5,
+      "description": "家中，气氛更加紧张，油井爆炸成为了大家的关注焦点。不过，这究竟和小帅有何关联呢？",
+      "prompt": "房间内讨论爆炸事件。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00053500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00053500.jpg"
+    },
+    {
+      "timestamp": 55,
+      "description": "有位女士若有所思地拿着文件，决定海上钻井的计划。问题是，这次的冒险会带来什么样的结果？",
+      "prompt": "一个人阅读文件，思考和计划。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00055000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00055000.jpg"
+    },
+    {
+      "timestamp": 56.5,
+      "description": "另一边，电话那头有人要求再钻一口天然气井，声音坚定，仿佛在宣告一场新的开始。",
+      "prompt": "一个人在打电话，谈论钻井。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00056500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00056500.jpg"
+    },
+    {
+      "timestamp": 57.5,
+      "description": "最后，一道悬念揭晓：新合伙人即将登场，是福是祸，还未可知。",
+      "prompt": "画面黑屏，传来关于新合伙人的消息。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00057500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00057500.jpg"
+    },
+    {
+      "timestamp": 58.5,
+      "description": "这个男人叫小帅，一纸合同摆在他面前，上面写着“你的新合伙人”，看样子这是要发大财的节奏啊！可是，合约背后究竟是福是祸，还真不好说。",
+      "prompt": "文件上出现“新合伙人”的字样。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00058500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00058500.jpg"
+    },
+    {
+      "timestamp": 59.5,
+      "description": "小帅的老爹可不买账，怒斥道：“这货可是个大麻烦，小子。”真是知子莫若父啊，若父的直觉常常是危机的前兆。",
+      "prompt": "老爹对小帅说出了内心的警告。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00059500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00059500.jpg"
+    },
+    {
+      "timestamp": 61,
+      "description": "小帅可不乐意了，半信半疑地盯着老爹，心里想着：“老爸你是不是又喝高了？”但话虽如此，心底的那丝不安可不容忽视。",
+      "prompt": "小帅对老爹作出了反应。",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00061000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00061000.jpg"
+    },
+    {
+      "timestamp": 63,
+      "description": "黑屏一秒钟，像是在给观众的心跳提速。看样子，后面的故事会有大变数。",
+      "prompt": "转为黑屏。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00063000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00063000.jpg"
+    },
+    {
+      "timestamp": 64,
+      "description": "画面一转，一只野猪正疯狂地在草地上狂奔。莫非这就是老爸口中的“麻烦”？看起来，它的确十分无奈且刺激。",
+      "prompt": "野猪在草地上奔跑。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00064000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00064000.jpg"
+    },
+    {
+      "timestamp": 65,
+      "description": "野猪继续箭一般飞奔，似乎摆脱不了背后某种压力。它是在逃命，还是在寻找什么？",
+      "prompt": "野猪继续奔跑。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00065000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00065000.jpg"
+    },
+    {
+      "timestamp": 66,
+      "description": "速度不减，狂奔不止，野猪穿过了一片密集的草丛，仿佛要把草丛撕裂个口子。不禁让人想问，究竟有什么在追它？",
+      "prompt": "野猪穿过草丛。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00066000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00066000.jpg"
+    },
+    {
+      "timestamp": 67,
+      "description": "这一仗野猪真是拿出了吃奶的力气，继续勇往直前，像个不甘命运的勇士。观众的心也随之提到了嗓子眼。",
+      "prompt": "野猪持续奔行。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00067000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00067000.jpg"
+    },
+    {
+      "timestamp": 68,
+      "description": "镜头拉远，野猪在广袤的草原上成了一个小黑点。如此放大的孤独感，究竟是在迎接什么，还是逃避什么？",
+      "prompt": "镜头转为俯视，野猪在草原上。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00068000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00068000.jpg"
+    },
+    {
+      "timestamp": 69,
+      "description": "影片的标题和各类信息跃上画面，像是要给观众喘息的机会。这个叫小帅的人和他的“麻烦”，将掀起怎样的风波呢？敬请期待。",
+      "prompt": "画面上出现电影信息。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00069000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00069000.jpg"
+    },
+    {
+      "timestamp": 72,
+      "description": "这个故事一开始，广阔的草原上显得异常宁静，仿佛暴风雨前的平静。然而，究竟是什么让这片安静的草原背后隐藏着不为人知的秘密？",
+      "prompt": "静谧的草原景色",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00072000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00072000.jpg"
+    },
+    {
+      "timestamp": 73,
+      "description": "画面一转，车辆驶入视野。两位不速之客到访，似乎正在寻找什么。是猎物？还是麻烦？悬念初现。",
+      "prompt": "车辆驶入草原",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00073000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00073000.jpg"
+    },
+    {
+      "timestamp": 74,
+      "description": "高处的一位男子手握武器，目光如炬。他在寻找目标，还是仅仅在吹风享受大自然？",
+      "prompt": "持枪男子在观察",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00074000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00074000.jpg"
+    },
+    {
+      "timestamp": 75,
+      "description": "咔嚓一声，狙击镜对准远方。随着镜头的拉近，草原的宁静被这精确的动作打破。他们在瞄准什么？",
+      "prompt": "狙击镜对准目标",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00075000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00075000.jpg"
+    },
+    {
+      "timestamp": 77.5,
+      "description": "“那边！那边！”紧张的指引声打断了草原的平静，仿佛即将上演一场大戏，他们的目标已锁定。",
+      "prompt": "指引方向",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00077500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00077500.jpg"
+    },
+    {
+      "timestamp": 78.5,
+      "description": "草丛间似有些许动静，究竟是什么引起了他们的注意？猎物，还是潜在的危险？",
+      "prompt": "草丛间的动静",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00078500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00078500.jpg"
+    },
+    {
+      "timestamp": 80,
+      "description": "枪口再次瞄准，狙击手严阵以待。草原上的一举一动都在他们的掌控之中。",
+      "prompt": "再次瞄准",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00080000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00080000.jpg"
+    },
+    {
+      "timestamp": 81,
+      "description": "俯瞰整个草原，车辆在荒野中缓缓前行。两位男士的目标究竟是什么？谜底即将揭开。",
+      "prompt": "俯瞰草原全景",
+      "duration": 5.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00081000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00081000.jpg"
+    },
+    {
+      "timestamp": 86.5,
+      "description": "紧握武器，神情紧张，仿佛一触即发。狙击手的心中是否也有一丝不安？",
+      "prompt": "紧张的狙击手",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00086500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00086500.jpg"
+    },
+    {
+      "timestamp": 87.5,
+      "description": "镜头推向远方，一只动物从草丛中冒出，打破了宁静。原来，他们的目标竟是它！这场草原上的追逐游戏，谁会是最后的赢家？",
+      "prompt": "惊现的动物",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00087500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00087500.jpg"
+    },
+    {
+      "timestamp": 89.5,
+      "description": "故事一开始，草丛中露出一双狡黠的小眼睛，是动物的本能，还是一种狡猾的策略？",
+      "prompt": "一只野生动物穿梭在草丛中，紧张而警觉。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00089500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00089500.jpg"
+    },
+    {
+      "timestamp": 90.5,
+      "description": "镜头一转，越野车在草地上疾驰，两位猎人全副武装，仿佛要在丛林中展开一场激烈的追逐。",
+      "prompt": "一辆越野车快速行驶，车上坐着全副武装的猎人。",
+      "duration": 8,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00090500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00090500.jpg"
+    },
+    {
+      "timestamp": 98.5,
+      "description": "猎人紧握猎枪，眼神专注，仿佛下一秒就要猎物现身。谁会是这场追逐的赢家呢？",
+      "prompt": "猎人手握猎枪，目光如炬。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00098500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00098500.jpg"
+    },
+    {
+      "timestamp": 99.5,
+      "description": "他们的表情略显紧张，或许此刻他们才意识到，野外的挑战远不止于此。",
+      "prompt": "猎人的神情中透出紧张和期待。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00099500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00099500.jpg"
+    },
+    {
+      "timestamp": 101,
+      "description": "越野车继续在草原上奔驰，仿佛在追逐那稍纵即逝的影子。究竟是什么吸引着他们如此全力以赴呢？",
+      "prompt": "越野车在草地上继续飞驰。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00101000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00101000.jpg"
+    },
+    {
+      "timestamp": 104,
+      "description": "车身上的标志彰显着这是一场顶级的冒险，究竟是为了心中的目标，还是单纯的热血刺激？",
+      "prompt": "车身上的“ULTIMATE TOP DRIVES”标志。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00104000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00104000.jpg"
+    },
+    {
+      "timestamp": 105,
+      "description": "车内装备精良，似乎所有的准备都是为了这场未知的挑战。",
+      "prompt": "车辆装备齐全，显示出专业水平。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00105000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00105000.jpg"
+    },
+    {
+      "timestamp": 107.5,
+      "description": "“这帮混蛋挺难缠啊。”看来这趟旅程并不如预想般简单，他们会如何应对呢？",
+      "prompt": "有人在抱怨旅途的艰险。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00107500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00107500.jpg"
+    },
+    {
+      "timestamp": 109,
+      "description": "猎人下车，满脸无奈，难道他们已经被逼到了绝境？",
+      "prompt": "猎人下车，显得有些无奈。",
+      "duration": 3.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00109000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00109000.jpg"
+    },
+    {
+      "timestamp": 112.5,
+      "description": "猎人徒步走向草原深处，仿佛心中还有未竟的使命。旅程的尽头，等待他们的会是什么呢？",
+      "prompt": "猎人徒步走向草原深处，继续他们的探险。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00112500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00112500.jpg"
+    },
+    {
+      "timestamp": 115.5,
+      "description": "这个男人开着霸气的越野车，仿佛在荒野中寻找刺激，车上的几个哥们儿神情淡定，仿佛对接下来要发生的事情早有预感。",
+      "prompt": "越野车在野外行驶",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00115500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00115500.jpg"
+    },
+    {
+      "timestamp": 116.5,
+      "description": "突然，一位大叔出现在草丛中，手持武器，眼神中透露着一丝挑战，似乎在说：“有我在，这片地盘你们别想轻易过去。”",
+      "prompt": "大叔持枪走在草地",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00116500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00116500.jpg"
+    },
+    {
+      "timestamp": 119,
+      "description": "车上的人继续前行，不急不躁，仿佛这只是一次普通的郊游，谁能想到背后即将上演一场猫捉老鼠的游戏呢？",
+      "prompt": "车上的人继续前行",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00119000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00119000.jpg"
+    },
+    {
+      "timestamp": 121.5,
+      "description": "大叔开始行动，向越野车走去，气势汹汹，似乎决心要给这些入侵者一个下马威。",
+      "prompt": "大叔走向越野车",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00121500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00121500.jpg"
+    },
+    {
+      "timestamp": 122.5,
+      "description": "车上的人叫了一声“瓦尔特”，不知是要提醒还是在为自己壮胆，这名字背后有何意义呢？",
+      "prompt": "呼喊瓦尔特",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00122500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00122500.jpg"
+    },
+    {
+      "timestamp": 123.5,
+      "description": "一个人迅速从车上跳下，动作敏捷，看来对接下来的行动早有准备，难道这是一场早已策划好的追逐？",
+      "prompt": "有人从车上跳下",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00123500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00123500.jpg"
+    },
+    {
+      "timestamp": 124.5,
+      "description": "紧急时刻，另一个人也跟着跳下，仿佛是要并肩作战，看来这场对峙还真有点意思。",
+      "prompt": "另一个人跳下车",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00124500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00124500.jpg"
+    },
+    {
+      "timestamp": 125.5,
+      "description": "两人开始飞速奔跑，向远处的大叔追去，准备来一场野外追逐赛。",
+      "prompt": "两人开始奔跑",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00125500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00125500.jpg"
+    },
+    {
+      "timestamp": 126.5,
+      "description": "他们在草丛中疾驰，阳光透过树叶洒在他们身上，这是一场考验体力与智慧的比赛。",
+      "prompt": "人在草丛中奔跑",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00126500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00126500.jpg"
+    },
+    {
+      "timestamp": 128.5,
+      "description": "终于，他们接近了大叔，准备下一步行动，究竟是合作还是对抗，悬念逐渐加深。",
+      "prompt": "接近大叔",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00128500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00128500.jpg"
+    },
+    {
+      "timestamp": 130.5,
+      "description": "这位神秘的士兵一闪而过，仿佛在演绎一场生死逃亡战。他慌张的背影透露着紧迫感，究竟他在逃离什么呢？",
+      "prompt": "士兵在草丛中奔跑。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00130500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00130500.jpg"
+    },
+    {
+      "timestamp": 131.5,
+      "description": "草丛里的静谧让人不安，似乎隐藏着不为人知的秘密。这里似乎潜伏着危险，还是另有玄机？",
+      "prompt": "寂静的草丛。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00131500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00131500.jpg"
+    },
+    {
+      "timestamp": 132.5,
+      "description": "俯瞰的视角中，几个人影散落在草地上，像是经历了一场激烈的冲突。是战斗的余波，还是和平的假象？",
+      "prompt": "草地上躺着几个人。",
+      "duration": 17.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00132500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00132500.jpg"
+    },
+    {
+      "timestamp": 150,
+      "description": "从高空俯瞰，整个场景充满了荒凉和孤独。那个小黑点，究竟是希望的火种，还是绝望的象征？",
+      "prompt": "空旷的草地景色。",
+      "duration": 4.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00150000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00150000.jpg"
+    },
+    {
+      "timestamp": 154.5,
+      "description": "视角依然在拉远，似乎是要展示一个更大的图景。究竟有什么重要的事物被隐藏在这片土地下呢？",
+      "prompt": "全景视野更广的草地。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00154500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00154500.jpg"
+    },
+    {
+      "timestamp": 155.5,
+      "description": "画面切换到一个显眼的抽油机，它的机械运作仿佛在演奏一曲工业的交响乐。是财富的象征，还是环境的代价？",
+      "prompt": "抽油机映入水中的画面。",
+      "duration": 6,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00155500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00155500.jpg"
+    },
+    {
+      "timestamp": 161.5,
+      "description": "工人们在油井旁忙碌，汗水与油污交织，背后是沉重的生活压力还是对未来的憧憬？",
+      "prompt": "工人在抽油机旁工作。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00161500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00161500.jpg"
+    },
+    {
+      "timestamp": 162.5,
+      "description": "夕阳余晖下，抽油机的剪影仿佛在述说一个关于努力和梦想的故事。这里的生活，究竟藏着怎样的故事呢？",
+      "prompt": "夕阳下的抽油机剪影。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00162500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00162500.jpg"
+    },
+    {
+      "timestamp": 163.5,
+      "description": "在昏暗的光线中，紧握双手的姿态让人感受到一种坚定，也许是一次重要的决策，或是深藏的祈祷。",
+      "prompt": "昏暗光线下的手。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00163500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00163500.jpg"
+    },
+    {
+      "timestamp": 166.5,
+      "description": "镜头定格在工业油井的运转中，油滴飞溅，似乎在宣告着一场新的开始或者结束。",
+      "prompt": "油井的运作景象。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00166500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00166500.jpg"
+    },
+    {
+      "timestamp": 167.5,
+      "description": "灯光璀璨，仿佛进入了梦幻世界。是庆祝，还是迷离？这一刻，观众的心都被吊起来了。",
+      "prompt": "模糊的灯光背景",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00167500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00167500.jpg"
+    },
+    {
+      "timestamp": 168.5,
+      "description": "镜头切到一个优雅的房间，暗示着一场重要的会面即将开始。究竟是热烈的交谈还是冷冰的对峙？",
+      "prompt": "优雅的室内环境",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00168500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00168500.jpg"
+    },
+    {
+      "timestamp": 170,
+      "description": "一个人坐在阴影中，手握着酒杯，似乎在思考着什么深刻的事情。手中的酒杯，是朋友还是敌人？",
+      "prompt": "举着酒杯的人",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00170000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00170000.jpg"
+    },
+    {
+      "timestamp": 171,
+      "description": "随着光影的变动，他的眼神中透露出一丝焦虑。潜台词：“这场游戏，我能赢吗？”",
+      "prompt": "焦虑的眼神",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00171000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00171000.jpg"
+    },
+    {
+      "timestamp": 172.5,
+      "description": "这位中年男子开始微微皱眉。是谁在他的脑海中挥之不去？",
+      "prompt": "微皱眉头的表情",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00172500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00172500.jpg"
+    },
+    {
+      "timestamp": 174,
+      "description": "场景转向工业区，阳光下的工厂透露出一种神秘的力量。这里将是展开大事件的舞台吗？",
+      "prompt": "工业区景象",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00174000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00174000.jpg"
+    },
+    {
+      "timestamp": 175.5,
+      "description": "一位神秘的金发女性登场，她的自信仿佛能够点燃整个房间。她究竟是谁？",
+      "prompt": "金发女性的自信姿态",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00175500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00175500.jpg"
+    },
+    {
+      "timestamp": 176.5,
+      "description": "她微微一笑，似乎对一切了然于胸。她的计划，真的能顺利进行吗？",
+      "prompt": "意味深长的微笑",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00176500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00176500.jpg"
+    },
+    {
+      "timestamp": 177.5,
+      "description": "镜头模糊，仿佛在倒映着某人的面孔。镜中的画面，是真实还是幻影？",
+      "prompt": "模糊的倒影",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00177500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00177500.jpg"
+    },
+    {
+      "timestamp": 178.5,
+      "description": "水中倒影逐渐清晰，似乎预示着隐藏已久的真相浮出水面。这一刻，谜底呼之欲出。",
+      "prompt": "水中的清晰倒影",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00178500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00178500.jpg"
+    },
+    {
+      "timestamp": 179.5,
+      "description": "这个镜头一开始就给观众带来了疑问，画面中水下的景象模糊不清，仿佛背后隐藏了一个大秘密。究竟是哪个角色在水中沉浮？",
+      "prompt": "水下模糊画面，显现神秘感",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00179500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00179500.jpg"
+    },
+    {
+      "timestamp": 180.5,
+      "description": "继续水下镜头，水中的人物似乎在挣扎，水泡不断上升，谁在水下？他在想什么，逃脱还是沉溺？",
+      "prompt": "水中挣扎，水泡上升",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00180500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00180500.jpg"
+    },
+    {
+      "timestamp": 182,
+      "description": "画面一转，阳光下的女人迎风而立，头发飘扬，她的表情坚定，似乎准备迎接即将到来的挑战。",
+      "prompt": "阳光下迎风而立",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00182000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00182000.jpg"
+    },
+    {
+      "timestamp": 184,
+      "description": "镜头切换到一位女子，神色凝重，水滴在她的面前跳跃，仿佛她的心情也一样波涛汹涌。",
+      "prompt": "水滴跳跃，凝重神情",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00184000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00184000.jpg"
+    },
+    {
+      "timestamp": 185,
+      "description": "画面中的水滴继续飞溅，一个模糊的轮廓若隐若现，带来更多的神秘感与悬念。",
+      "prompt": "水滴飞溅，神秘轮廓",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00185000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00185000.jpg"
+    },
+    {
+      "timestamp": 186,
+      "description": "两位女子背对而立，面前的水滴带着一种不可言喻的紧张感，她们之间隐藏了怎样的故事？",
+      "prompt": "两女子背对水滴飞溅",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00186000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00186000.jpg"
+    },
+    {
+      "timestamp": 187.5,
+      "description": "黑暗中的男子，目光深邃，仿佛正在思考着什么重大决定。他的内心独白未曾出口。",
+      "prompt": "黑暗中深邃目光",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00187500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00187500.jpg"
+    },
+    {
+      "timestamp": 188.5,
+      "description": "这位带着牛仔帽的男子，注视着远方，像是在等待什么。黄昏时刻，故事即将揭晓。",
+      "prompt": "牛仔帽男子注视远方",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00188500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00188500.jpg"
+    },
+    {
+      "timestamp": 189.5,
+      "description": "银发男子在金色光辉中若有所思，他的身影给人一种岁月洗礼后的从容与淡定。",
+      "prompt": "银发男子金色光辉",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00189500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00189500.jpg"
+    },
+    {
+      "timestamp": 190.5,
+      "description": "金色光晕中，他似乎找到了答案，嘴角微微上扬，预示着一场新的开始。",
+      "prompt": "光晕中微笑男子",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00190500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00190500.jpg"
+    },
+    {
+      "timestamp": 191.5,
+      "description": "在耀眼的灯光下，一个神秘的身影缓缓出现。是谁在这关键时刻挺身而出？这背后的故事可不简单。",
+      "prompt": "灯光下的神秘身影",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00191500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00191500.jpg"
+    },
+    {
+      "timestamp": 192.5,
+      "description": "突然间，巨大的爆炸声响彻天际！一场惊天动地的事件即将揭开序幕，谁能在这场混乱中幸存？",
+      "prompt": "震撼的爆炸场景",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00192500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00192500.jpg"
+    },
+    {
+      "timestamp": 193.5,
+      "description": "地面上，一个模糊的身影静静躺着，生死未卜。是英雄倒下，还是反派的计划得逞？",
+      "prompt": "地面上倒下的身影",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00193500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00193500.jpg"
+    },
+    {
+      "timestamp": 194.5,
+      "description": "硝烟弥漫中，一群人影渐行渐远。他们是拯救者还是肇事者？一切仍是迷雾重重。",
+      "prompt": "烟雾中的人影",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00194500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00194500.jpg"
+    },
+    {
+      "timestamp": 195.5,
+      "description": "镜头一转，城市的倒影在水中摇曳，是现实的扭曲，还是内心的挣扎？",
+      "prompt": "水中城市倒影",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00195500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00195500.jpg"
+    },
+    {
+      "timestamp": 196.5,
+      "description": "寂静的夜晚，灯火通明的小路，似乎在等待着什么重要的事情发生。",
+      "prompt": "夜晚的小路灯火",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00196500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00196500.jpg"
+    },
+    {
+      "timestamp": 197.5,
+      "description": "水中漂浮着一枚金币，这是一种财富的象征，还是隐藏的线索？",
+      "prompt": "水中的金币",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00197500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00197500.jpg"
+    },
+    {
+      "timestamp": 198.5,
+      "description": "同样的画面再次出现，似乎在强调着什么重要的信息。我们是不是错过了什么关键？",
+      "prompt": "重复出现的金币",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00198500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00198500.jpg"
+    },
+    {
+      "timestamp": 199.5,
+      "description": "黄昏下，橄榄球赛即将开始。每一个运动员都屏息以待，这是一场决定命运的战斗。",
+      "prompt": "橄榄球赛前的对峙",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00199500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00199500.jpg"
+    },
+    {
+      "timestamp": 200.5,
+      "description": "激烈的对抗拉开帷幕，胜负难料！到底谁能在这场比赛中脱颖而出？",
+      "prompt": "橄榄球比赛中",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00200500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00200500.jpg"
+    },
+    {
+      "timestamp": 201.5,
+      "description": "在夕阳的余晖下，一群工人在忙碌地搭建什么，汗水与尘土交织。这些人在干什么呢？是修建未来的高楼大厦，还是在为某个秘密计划忙碌？",
+      "prompt": "工人在搭建设备，阳光透过灰尘。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00201500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00201500.jpg"
+    },
+    {
+      "timestamp": 202.5,
+      "description": "一个工人正在用力挥舞工具，似乎在与某种顽固的东西较劲。这是对抗自然的力量，还是在敲开命运的枷锁？",
+      "prompt": "工人用力挥动工具，背景阳光刺眼。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00202500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00202500.jpg"
+    },
+    {
+      "timestamp": 203.5,
+      "description": "一排排头盔整齐地排列着，似乎在昭示着一场没有硝烟的战争。这些是战斗的勇士，还是一群普通的工人？",
+      "prompt": "多顶安全帽整齐排列，沾满灰尘。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00203500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00203500.jpg"
+    },
+    {
+      "timestamp": 204.5,
+      "description": "高楼大厦的玻璃窗前，一个身影若有所思地打着电话。他是在汇报工作，还是在策划一场翻天覆地的变革？",
+      "prompt": "一位男子站在大厦窗前打电话，背景是城市天际线。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00204500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00204500.jpg"
+    },
+    {
+      "timestamp": 206,
+      "description": "电话的对话似乎很重要，因为他目不转睛地盯着窗外，仿佛那里隐藏着某个终极答案。窗外的城市，是梦想开始的地方，还是迷失方向的起点？",
+      "prompt": "男子继续打电话，窗外阳光灿烂。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00206000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00206000.jpg"
+    },
+    {
+      "timestamp": 207,
+      "description": "在夕阳的照射下，一个孤独的身影在油田上踱步。那是即将出现的希望，还是正消逝的辉煌？",
+      "prompt": "夕阳下，孤独的身影在油田上。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00207000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00207000.jpg"
+    },
+    {
+      "timestamp": 208,
+      "description": "地面上油污的反光倒映着模糊的人影，像是幻觉般的不真实。谁会想到这里隐藏着怎样的秘密？",
+      "prompt": "地面油污反射出模糊的人影。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00208000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00208000.jpg"
+    },
+    {
+      "timestamp": 209,
+      "description": "一只手在油水中挣扎，指甲上的伤痕深深扎在心里。是求生的渴望，还是无望的放弃？",
+      "prompt": "手在油水中挣扎，指甲破损。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00209000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00209000.jpg"
+    },
+    {
+      "timestamp": 210,
+      "description": "镜头突然倒转，天地颠倒，似乎预示着某种巨变即将到来。是命运的翻转，还是一场新的开始？",
+      "prompt": "天地倒转，一个人影模糊不清。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00210000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00210000.jpg"
+    },
+    {
+      "timestamp": 211,
+      "description": "大地辽阔苍茫，片名“LANDMAN”赫然显现。是这片土地的主人，还是被土地束缚的囚徒？",
+      "prompt": "辽阔大地上出现片名“LANDMAN”。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00211000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00211000.jpg"
+    },
+    {
+      "timestamp": 214,
+      "description": "这个男人叫小帅，孤独地站在广袤的荒野中央，他的梦想像这片土地一样广阔，却有点儿荒凉。究竟是什么样的故事能在这样的背景下展开？",
+      "prompt": "广阔的荒野和电影标题",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00214000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00214000.jpg"
+    },
+    {
+      "timestamp": 215.5,
+      "description": "这片土地属于小帅，但这位编剧Taylor Sheridan要告诉我们，这可不只是一个普通的故事。难道他有什么秘密隐藏在这片荒原之中？",
+      "prompt": "编剧名字和荒野",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00215500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00215500.jpg"
+    },
+    {
+      "timestamp": 218,
+      "description": "随着镜头移动，荒原仍然无边无际，仿佛在说：‘这里有着无数未解之谜，等着你来探索。’",
+      "prompt": "连绵的荒野",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00218000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00218000.jpg"
+    },
+    {
+      "timestamp": 220.5,
+      "description": "Stephen Kay这个导演可不是一般人，他正要把荒野变成一个充满悬念和惊喜的舞台。准备好了吗？",
+      "prompt": "导演名字和荒野",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00220500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00220500.jpg"
+    },
+    {
+      "timestamp": 221.5,
+      "description": "画面一转，德克萨斯的旗帜在风中飘扬，仿佛在宣告：这里是牛仔的地盘，自由与梦想在此交织。",
+      "prompt": "飘扬的德克萨斯州旗",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00221500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00221500.jpg"
+    },
+    {
+      "timestamp": 224,
+      "description": "城市的高楼大厦渐渐显露，这里是繁华与宁静的交汇处。小帅的故事是不是就藏在这钢筋水泥中呢？",
+      "prompt": "城市街景和高楼大厦",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00224000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00224000.jpg"
+    },
+    {
+      "timestamp": 226,
+      "description": "再来一辆救护车疾驰而过，这城市的生活是不是总是那么匆忙？小帅在这里的冒险又会如何展开呢？",
+      "prompt": "街道上的救护车",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00226000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00226000.jpg"
+    },
+    {
+      "timestamp": 227,
+      "description": "高楼的玻璃反射着城市的全貌，可是这些反射中有没有藏着小帅的秘密呢？",
+      "prompt": "现代高楼的玻璃反射",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00227000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00227000.jpg"
+    },
+    {
+      "timestamp": 229.5,
+      "description": "镜头拉近，城市的天际线渐渐显露，一个新的故事即将展开。小帅，你准备好了吗？",
+      "prompt": "城市的天际线",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00229500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00229500.jpg"
+    },
+    {
+      "timestamp": 230.5,
+      "description": "室内的一角，凌乱的沙发和打开的书本。小帅是否在这里酝酿着一个改变命运的计划呢？",
+      "prompt": "室内的沙发和书本",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00230500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00230500.jpg"
+    },
+    {
+      "timestamp": 232,
+      "description": "一开场就是一幅繁忙的都市景象，阳光透过玻璃窗，投射在精致的办公室里。桌子上堆满了文件，而角落的沙发上随意放着一条毯子，仿佛在诉说着这里的主人有多么忙碌。",
+      "prompt": "一个现代化办公室，阳光透过窗户洒在室内，桌上堆满文件。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00232000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00232000.jpg"
+    },
+    {
+      "timestamp": 235,
+      "description": "只见一位女士正在翻阅文件，神情专注，眉头微微皱起，仿佛在对一堆复杂的数据进行最后的审视。这个时刻，她可能在思考：‘今天的报告可不能出错了！’",
+      "prompt": "一个女人正在专心致志地查看文件，眉头紧锁。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00235000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00235000.jpg"
+    },
+    {
+      "timestamp": 236.5,
+      "description": "她继续埋头苦干，对周围的环境毫无察觉。就在这时，电话铃声突然响起，打断了她的思绪，她心里可能有点小声埋怨：‘谁又来打扰我？’",
+      "prompt": "女人继续查看文件，环境安静却专注。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00236500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00236500.jpg"
+    },
+    {
+      "timestamp": 238,
+      "description": "镜头拉远，我们看到她孤身一人在高楼大厦中的办公室里，显得微不足道。繁忙的城市背景与她的孤独形成鲜明对比。她心中或许想：‘在这个城市里，到底什么才是真正重要的呢？’",
+      "prompt": "全景镜头展示城市中高楼大厦中的办公室。",
+      "duration": 5.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00238000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00238000.jpg"
+    },
+    {
+      "timestamp": 243.5,
+      "description": "画面一转，尘土飞扬，一辆越野车在公路上飞驰。车上的人语气略带无奈地喊道：‘你能把这破车开稳点吗？’这句抱怨显得生动又真实。",
+      "prompt": "一辆越野车在尘土飞扬的公路上行驶，车轮转动。",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00243500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00243500.jpg"
+    },
+    {
+      "timestamp": 245.5,
+      "description": "回答来得迅速而干脆：‘不，我开不稳。’这无厘头的对话让人不禁莞尔，仿佛这趟旅程注定要充满曲折。",
+      "prompt": "越野车继续行驶，车上的对话滑稽又无奈。",
+      "duration": 3.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00245500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00245500.jpg"
+    },
+    {
+      "timestamp": 249,
+      "description": "车上另一位乘客调侃道：‘你是不是嫌这高速太无聊？’语气里满是调皮，气氛变得轻松又愉快。",
+      "prompt": "车内，一位乘客调侃司机，气氛轻松。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00249000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00249000.jpg"
+    },
+    {
+      "timestamp": 250.5,
+      "description": "司机笑着回答：‘信不信我直接冲进那边牧场？时速80英里！’这番豪言壮语让人不禁好奇：‘这司机是认真的吗？’",
+      "prompt": "司机开玩笑式地说要冲进牧场，语气自信。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00250500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00250500.jpg"
+    },
+    {
+      "timestamp": 253.5,
+      "description": "后座的乘客大笑着劝道：‘那你就开慢点。’这种轻松的互动让人感受到旅途的乐趣，比目的地更重要的是这一路的欢声笑语。",
+      "prompt": "后座乘客劝司机慢点开，车内笑声不断。",
+      "duration": 5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00253500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00253500.jpg"
+    },
+    {
+      "timestamp": 258.5,
+      "description": "司机突然转头，半开玩笑半认真地说：‘亲爱的，我根本没叫你来，记得吗？’这一句让人不禁猜想，这趟旅途究竟是谁的主意？",
+      "prompt": "司机半开玩笑地提到，乘客的到来并非他所愿。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00258500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00258500.jpg"
+    },
+    {
+      "timestamp": 261,
+      "description": "开篇就是一个大悬念：“咱们的房子又不会自己送上门”。看来的确有大动作，难道要搬家？",
+      "prompt": "车内，一位女士坐在驾驶座，似乎在思考些什么。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00261000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00261000.jpg"
+    },
+    {
+      "timestamp": 262,
+      "description": "镜头一转，继续在车里忙活。看样子，她的心思不在这趟旅行上，似乎更关心不远处的新家。",
+      "prompt": "车内视角，女士在车内调整什么东西。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00262000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00262000.jpg"
+    },
+    {
+      "timestamp": 265,
+      "description": "另一位角色上线，他质问道：“不是你要见斯蒂芬吗？”这到底是谁的计划呢？",
+      "prompt": "一位戴着牛仔帽的男士，专注开车。",
+      "duration": 5.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00265000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00265000.jpg"
+    },
+    {
+      "timestamp": 270.5,
+      "description": "空气中弥漫着一丝紧张：“生气这么臭，谁惹着你了？”有故事。",
+      "prompt": "两人在车里对话，男士询问对方是否生气。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00270500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00270500.jpg"
+    },
+    {
+      "timestamp": 273,
+      "description": "“生活抛出它那玩意狠狠摔了我一顿。”看来，过去的事情让这位大叔郁闷不已。",
+      "prompt": "男士继续开车，似乎在抱怨生活。",
+      "duration": 3.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00273000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00273000.jpg"
+    },
+    {
+      "timestamp": 276.5,
+      "description": "女士陷入沉思，或许在盘算着如何打破这车里的尴尬气氛。",
+      "prompt": "女士望向窗外，若有所思。",
+      "duration": 5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00276500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00276500.jpg"
+    },
+    {
+      "timestamp": 281.5,
+      "description": "突然，男士问：“你在干什么？”难道有什么意外要发生了？",
+      "prompt": "男士转头询问，显然有些惊讶。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00281500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00281500.jpg"
+    },
+    {
+      "timestamp": 282.5,
+      "description": "气氛骤变，车里发生了什么不为人知的事情！",
+      "prompt": "车内视角变暗，似乎情况紧急。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00282500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00282500.jpg"
+    },
+    {
+      "timestamp": 283.5,
+      "description": "女士做出意外举动，车内的紧张瞬间被打破。她到底想干嘛？",
+      "prompt": "女士从后座靠向前座，与男士交流。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00283500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00283500.jpg"
+    },
+    {
+      "timestamp": 286.5,
+      "description": "女士提出：“亲爱的，不如我来。”看来她有自己的计划和安排，接下来会如何发展？",
+      "prompt": "女士靠近男士，提出自己的建议。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00286500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00286500.jpg"
+    },
+    {
+      "timestamp": 288,
+      "description": "车厢里，气氛微妙。一位大叔正襟危坐，眼神略显紧张，而旁边的女士却似乎在低声说着什么，引得大叔表情微妙变化。是要表白？还是开玩笑？",
+      "prompt": "车内两人坐在一起，女士似乎在与大叔交流。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00288000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00288000.jpg"
+    },
+    {
+      "timestamp": 289.5,
+      "description": "女士突然有所动作，大叔明显有些无所适从，整个车厢空气都凝固了一瞬间。莫非这是一场车内的突发事件？",
+      "prompt": "女士向大叔靠近，车内气氛紧张。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00289500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00289500.jpg"
+    },
+    {
+      "timestamp": 290.5,
+      "description": "镜头切到公路上，两辆车一前一后，速度不慢。这是要开始一场公路追逐战的前奏吗？",
+      "prompt": "公路上两辆车行驶。",
+      "duration": 5.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00290500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00290500.jpg"
+    },
+    {
+      "timestamp": 296,
+      "description": "大叔手中握着一把疑似遥控器的东西，嘴里喊着：“你干嘛用牙？”难道是某种隐秘行动被曝光？",
+      "prompt": "大叔拿着物品，似乎有些急躁。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00296000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00296000.jpg"
+    },
+    {
+      "timestamp": 297.5,
+      "description": "车子全速前进，后方的车辆紧追不舍，似乎在进行激烈的追逐，前方的危险即将来临。",
+      "prompt": "公路上车辆飞速行驶。",
+      "duration": 4,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00297500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00297500.jpg"
+    },
+    {
+      "timestamp": 301.5,
+      "description": "大叔喊着“有观众了！”女士快速坐起来，车外似乎有重大事件发生，难道正被监视？",
+      "prompt": "车内两人注意力转向窗外。",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00301500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00301500.jpg"
+    },
+    {
+      "timestamp": 303.5,
+      "description": "一辆警车紧紧贴近，公路上的情况开始变得紧张，难道是因为超速？",
+      "prompt": "警车与大叔的车并排行驶。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00303500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00303500.jpg"
+    },
+    {
+      "timestamp": 305,
+      "description": "警车里的警察示意大叔把车窗摇下来，看来一场公路对话无可避免，要怎么解释呢？",
+      "prompt": "警车上的警察示意。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00305000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00305000.jpg"
+    },
+    {
+      "timestamp": 307.5,
+      "description": "女士在车窗外开心地打招呼，仿佛见到了老朋友，警察会给好脸色吗？",
+      "prompt": "女士向警车挥手。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00307500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00307500.jpg"
+    },
+    {
+      "timestamp": 309,
+      "description": "警察表示可以给大叔开罚单，这场公路上的小插曲是要以罚款结束吗？",
+      "prompt": "警察与大叔交流。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00309000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00309000.jpg"
+    },
+    {
+      "timestamp": 310.5,
+      "description": "这个场景一开始就充满了紧张感——警车上的人似乎在警告对方，而对方却毫不在意地继续开车。这个开场就像是要告诉我们：接下来，有好戏看了！",
+      "prompt": "一辆警车和一辆卡车并排行驶，警察和司机对话。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00310500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00310500.jpg"
+    },
+    {
+      "timestamp": 311.5,
+      "description": "不慌不忙的司机一脸无所谓，仿佛在说：“我就是不怕你开罚单！”而乘客在旁边似乎在调侃：“放心吧，我们一定会乖乖的！”这对话要不是在高速公路上，简直像情侣间的打情骂俏。",
+      "prompt": "卡车里的乘客和司机，似乎在安抚警察。",
+      "duration": 5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00311500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00311500.jpg"
+    },
+    {
+      "timestamp": 316.5,
+      "description": "随着镜头的推移，警察也无奈地摇了摇头，仿佛在心里嘀咕：“算了，我还有更重要的事情要处理。”这场景让人不禁想问，司机背后到底有什么底气？",
+      "prompt": "警车司机无奈放弃对话。",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00316500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00316500.jpg"
+    },
+    {
+      "timestamp": 318.5,
+      "description": "随着车辆渐行渐远，紧张感似乎有所缓解。两辆车隔着一段距离并排行驶，阳光洒在车顶上，仿佛是在为接下来的剧情做铺垫。",
+      "prompt": "两辆车在高速公路上并排行驶。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00318500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00318500.jpg"
+    },
+    {
+      "timestamp": 321,
+      "description": "车内的对话继续，司机的搭档似乎略显不耐烦：“看到了吧？这就是你搞的麻烦。”司机也只能无奈地笑笑，这段对话不禁让人怀疑，究竟是怎样的麻烦让他们如此轻松？",
+      "prompt": "卡车内，乘客向司机抱怨。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00321000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00321000.jpg"
+    },
+    {
+      "timestamp": 323.5,
+      "description": "乘客撒娇地靠在司机肩膀上，甜甜地喊了声“宝贝”。这下观众都明白了，原来一切问题都在情感上解决。果然，爱情的力量是不可阻挡的！",
+      "prompt": "乘客靠在司机肩上，甜蜜对话。",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00323500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00323500.jpg"
+    },
+    {
+      "timestamp": 325.5,
+      "description": "车载电话响起，屏幕上显示一个名字——Cam Miller。这电话究竟是工作上的，还是私人事务？让人不禁在心里打起了问号。",
+      "prompt": "车内电话响起，屏幕显示来电人名。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00325500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00325500.jpg"
+    },
+    {
+      "timestamp": 327,
+      "description": "司机拿起电话，似乎要接通。而乘客则一脸好奇又略带不安，手握方向盘的他，内心似乎在权衡，到底该不该接？这通电话会不会打破他们的平静？",
+      "prompt": "司机准备接电话，乘客显得好奇。",
+      "duration": 4,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00327000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00327000.jpg"
+    },
+    {
+      "timestamp": 331,
+      "description": "镜头一转，画面切换到一间现代感十足的办公室。阳光透过窗户洒在地板上，窗台前的人正若有所思地看着远方。她似乎在思考着一项重大的决定。",
+      "prompt": "城市高楼中的现代办公室，人物站在窗边。",
+      "duration": 3.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00331000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00331000.jpg"
+    },
+    {
+      "timestamp": 334.5,
+      "description": "这位职场女性接起电话，语气坚定：“让我看看我们有多缺钱。”究竟是什么让她如此坚定地面对？是事业上的挑战，还是生活中的压力？一切都在等待揭晓。",
+      "prompt": "人物接电话，语气坚定地谈论资金问题。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00334500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00334500.jpg"
+    },
+    {
+      "timestamp": 337.5,
+      "description": "这个男人穿着牛仔帽，满脸严肃地开车，看似去参加一个重要的商务会议，但旁边却有位女士靠着他睡得正香。难道他要带着她一起去开会？还是说另有隐情？",
+      "prompt": "道路上行驶的汽车，车内有一位穿着牛仔帽的男人和一位正在休息的女士。",
+      "duration": 4.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00337500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00337500.jpg"
+    },
+    {
+      "timestamp": 342,
+      "description": "另一位女士在办公室打电话，语气急迫。她问对方开完会能不能来找她，这边的电话内容似乎揭示了一个紧急情况，她是否在策划什么大动作呢？",
+      "prompt": "办公室里，一位女士正在打电话，神情紧张。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00342000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00342000.jpg"
+    },
+    {
+      "timestamp": 345,
+      "description": "高档办公室里，窗外景色优美，办公室空荡荡的，地上有件衣物。这个细节似乎透露出某种匆忙，难道是刚刚发生了什么吗？",
+      "prompt": "空荡荡的办公室，窗外可以看到城市景色，地面上散落着衣物。",
+      "duration": 3,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00345000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00345000.jpg"
+    },
+    {
+      "timestamp": 348,
+      "description": "镜头一转，汽车快速在公路上飞驰，仿佛在进行一场急速追赶。车轮的快速移动暗示着接下来将有一场紧张的追逐。",
+      "prompt": "快速移动的汽车轮胎，显示出行驶中的速度。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00348000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00348000.jpg"
+    },
+    {
+      "timestamp": 349,
+      "description": "听到“给丽贝卡·法尔利内打电话”的指令，这是要干什么？是要通风报信还是商量对策？这通电话似乎至关重要。",
+      "prompt": "汽车在公路上行驶，字幕显示打电话给某人。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00349000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00349000.jpg"
+    },
+    {
+      "timestamp": 350,
+      "description": "镜头继续跟随汽车的行驶，公路上空无一人，只有遥远的电线杆陪伴。看来这通电话的背后有个不为人知的秘密。",
+      "prompt": "汽车在空旷的公路上继续行驶，远处电线杆逐渐变得模糊。",
+      "duration": 1.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00350000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00350000.jpg"
+    },
+    {
+      "timestamp": 351.5,
+      "description": "汽车在公路上逐渐加速，看来司机心里藏着什么计划。究竟是什么让他如此焦急？",
+      "prompt": "汽车在加速行驶，仿佛在赶时间。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00351500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00351500.jpg"
+    },
+    {
+      "timestamp": 352.5,
+      "description": "车内的人再度确认打电话给某位女士，显然这位女士的介入将改变这场游戏的规则，她会带来什么样的变化呢？",
+      "prompt": "汽车内部，乘客确认需要拨打电话给某位女士。",
+      "duration": 2.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00352500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00352500.jpg"
+    },
+    {
+      "timestamp": 355,
+      "description": "健身房里，充满力量感的举重动作，似乎在为一场挑战做准备。这是谁在锻炼，为何如此卖力，是否在为即将到来的事件做准备？",
+      "prompt": "健身房内，正在进行举重训练。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00355000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00355000.jpg"
+    },
+    {
+      "timestamp": 356,
+      "description": "力量不断加码，挑战正在升级。看样子，接下来会有一场关于力量和意志的对决，到底是谁能挺过这一关？",
+      "prompt": "继续在健身房内进行的举重训练，显示出沉重的重量和坚定的意志。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00356000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00356000.jpg"
+    },
+    {
+      "timestamp": 357,
+      "description": "嘿，这个身影在挑战重量级杠铃，背上扛着的不仅仅是器材，更是生活的重担啊！",
+      "prompt": "一位健身者在力量训练中，肩扛杠铃。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00357000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00357000.jpg"
+    },
+    {
+      "timestamp": 358,
+      "description": "健身房里，铁器的碰撞声此起彼伏。咱们的主角正在和自己的极限较劲，旁边的人都不敢打扰。",
+      "prompt": "健身房内，多个运动器材与用户，主角在深蹲架上。",
+      "duration": 4,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00358000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00358000.jpg"
+    },
+    {
+      "timestamp": 362,
+      "description": "这是一场个人的较量，汗水在脸颊流淌，心里默念：“加油，就差一点点！”",
+      "prompt": "再次聚焦于健身者的努力与专注。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00362000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00362000.jpg"
+    },
+    {
+      "timestamp": 363,
+      "description": "每一次下蹲都像是在问自己：你能坚持到什么时候？",
+      "prompt": "健身者继续下蹲，显示出坚持与韧劲。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00363000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00363000.jpg"
+    },
+    {
+      "timestamp": 364,
+      "description": "随着节奏，肌肉的酸痛逐渐袭来，精神的坚持才是关键。",
+      "prompt": "健身者继续下蹲，展现出疲惫但不放弃的神情。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00364000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00364000.jpg"
+    },
+    {
+      "timestamp": 365,
+      "description": "“再来一次，我能行！”这是心中的呐喊，外人听不到，却充满力量。",
+      "prompt": "健身者继续投入力量训练中。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00365000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00365000.jpg"
+    },
+    {
+      "timestamp": 366,
+      "description": "镜子里映出的不仅是身体，还有那颗永不服输的心。",
+      "prompt": "镜子中的健身者，展现出坚定的眼神。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00366000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00366000.jpg"
+    },
+    {
+      "timestamp": 367,
+      "description": "突然一个动作失误，手一松，心里一惊，忙着稳住局面。",
+      "prompt": "健身者在下蹲时出现失误，尝试控制局势。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00367000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00367000.jpg"
+    },
+    {
+      "timestamp": 368,
+      "description": "迅速调整，抹去汗水，心里暗自庆幸：“好险，差点就丢了面子！”",
+      "prompt": "健身者调整姿势，确保安全。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00368000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00368000.jpg"
+    },
+    {
+      "timestamp": 369,
+      "description": "虽然经历波折，但毅力可嘉，整装待发，继续挑战下一组动作。",
+      "prompt": "健身者迅速恢复，准备继续练习。",
+      "duration": 1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00369000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00369000.jpg"
+    },
+    {
+      "timestamp": 370,
+      "description": "健身房里，一个姑娘正专注地盯着手机，表情略显认真。大概是看到了什么惊天大新闻，还是...谁的朋友圈更新了？",
+      "prompt": "年轻女子在健身房查看手机屏幕。",
+      "duration": 3.5,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00370000.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00370000.jpg"
+    },
+    {
+      "timestamp": 373.5,
+      "description": "原来她在跟人打电话！既然在健身房还能聊得这么投入，看来是个健身老手。旁边的大哥默默健身，心想：这位姐，你到底是来运动还是来社交的？",
+      "prompt": "女子在健身房打电话，旁边有人在锻炼。",
+      "duration": 2,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00373500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00373500.jpg"
+    },
+    {
+      "timestamp": 375.5,
+      "description": "话音刚落，旁边有人挑衅道：“一千块，她肯定在练躯推。”这句话瞬间在空气中留下了悬念：姑娘会不会接受挑战呢？",
+      "prompt": "有人提到赌注，旁观者发表意见。",
+      "duration": 0.1,
+      "image_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00375500.jpg",
+      "img_path": ".analysis_data/frames/70ee7a59-f497-4af7-941a-6ae3cdc31f79/shot_00375500.jpg"
+    }
+  ]
+}

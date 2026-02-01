@@ -1,0 +1,17 @@
+{
+  "id": "a1b3c57a-d675-4b3c-bc73-c013834247ef",
+  "name": "456456",
+  "created_at": "2025-12-26T06:39:35.912Z",
+  "updated_at": "2025-12-26T06:40:11.093Z",
+  "videoList": [
+    {
+      "id": "1f5d7424-1b64-4758-9bf7-a1d6b719e58a",
+      "name": "今天谁也出不去.mp4",
+      "path": "C:\\Users\\chengcheng\\Downloads\\今天谁也出不去.mp4",
+      "thumbnail": "",
+      "duration": 18.018005,
+      "isAnalyzed": true,
+      "analysis_config": {}
+    }
+  ]
+}

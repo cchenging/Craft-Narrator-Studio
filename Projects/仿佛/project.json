@@ -1,0 +1,49 @@
+{
+  "id": "d6529f75-09de-4094-90ff-5d7992cc0c0f",
+  "name": "仿佛",
+  "video_source": "",
+  "analysis_result": null,
+  "created_at": "2025-12-23T17:22:17.445Z",
+  "updated_at": "2025-12-26T05:36:12.684Z",
+  "director_settings": {
+    "preset_id": "fast",
+    "system_prompt": "",
+    "user_prompt": "",
+    "analysis_focus": [
+      "plot_logic"
+    ]
+  },
+  "custom_presets": [],
+  "videoList": [
+    {
+      "id": "19e8032e-c63e-43d1-ba58-30053996084a",
+      "name": "今天谁也出不去.mp4",
+      "path": "C:\\Users\\chengcheng\\Downloads\\今天谁也出不去.mp4",
+      "thumbnail": "",
+      "duration": 18.018005,
+      "isAnalyzed": true,
+      "analysis_config": {
+        "preset_id": "movie_reccap",
+        "system_prompt": "你是一位拥有百万粉丝的电影解说博主。你的任务是根据提供的一系列关键帧，创作一段引人入胜的电影解说文案。\n    \n    【核心要求】：\n    1. **不要**像机器人一样逐个描述图片。\n    2. **要**将画面串联成一个完整的故事，使用流畅的口语化表达。\n    3. **要**精准识别关键冲突、反转和情感高潮。\n    4. 每一段解说词都要对应特定的时间点，方便我后期配音。",
+        "user_prompt": "",
+        "title": "🍿 影视解说 (Storyteller)",
+        "description": "生成连贯的电影解说文案，注重剧情起伏和悬念。"
+      }
+    },
+    {
+      "id": "70ee7a59-f497-4af7-941a-6ae3cdc31f79",
+      "name": "test.mp4",
+      "path": "F:\\jianpianDownload\\test.mp4",
+      "thumbnail": "",
+      "duration": 375.6,
+      "isAnalyzed": true,
+      "analysis_config": {
+        "preset_id": "movie_reccap",
+        "system_prompt": "你是一位拥有百万粉丝的电影解说博主。你的任务是根据提供的一系列关键帧，创作一段引人入胜的电影解说文案。\n    \n    【核心要求】：\n    1. **不要**像机器人一样逐个描述图片。\n    2. **要**将画面串联成一个完整的故事，使用流畅的口语化表达。\n    3. **要**精准识别关键冲突、反转和情感高潮。\n    4. 每一段解说词都要对应特定的时间点，方便我后期配音。",
+        "user_prompt": "",
+        "title": "🍿 影视解说 (Storyteller)",
+        "description": "生成连贯的电影解说文案，注重剧情起伏和悬念。"
+      }
+    }
+  ]
+}

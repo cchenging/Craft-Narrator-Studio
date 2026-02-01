@@ -1,0 +1,18 @@
+{
+  "id": "1bdcd162-a374-447d-8f63-ca7a6973cfc2",
+  "name": "是啊打撒都是",
+  "video_source": "",
+  "analysis_result": null,
+  "created_at": "2025-12-24T16:25:41.911Z",
+  "updated_at": "2025-12-24T16:25:41.912Z",
+  "director_settings": {
+    "preset_id": "fast",
+    "system_prompt": "",
+    "user_prompt": "",
+    "analysis_focus": [
+      "plot_logic"
+    ]
+  },
+  "custom_presets": [],
+  "videoList": []
+}

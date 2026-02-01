@@ -1,0 +1,179 @@
+{
+  "timeline": [
+    {
+      "timestamp": 0,
+      "description": "【黄金开场】这个场景开场，我们看到餐桌旁坐着一个神情自若的鸡头型男，刚一见面就透出一股“不怕麻烦来找我”的强大气场。看来这位鸡兄是这里的老大？",
+      "prompt": "animation, cartoon chicken wearing sunglasses, sitting confidently at a restaurant table, humorous",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00000000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00000000.jpg"
+    },
+    {
+      "timestamp": 11,
+      "description": "鸡头兄和他的两位朋友正忙着品尝桌上的各种美食。看这架势，他们貌似正计划进行一场“美食征服战”。不过，眼神微眯中也透露出几丝蠢蠢欲动的不安，难道有什么大事即将发生？",
+      "prompt": "cartoon, chicken and friends eating various dishes at a lively table, humorous mood, animation",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00011000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00011000.jpg"
+    },
+    {
+      "timestamp": 23.5,
+      "description": "夜幕降临，远远地我们看到三位白色人物围坐在桌旁。有一种令人不安的平静，就像暴风雨前的宁静。此时，似乎有什么故事要缓缓展开。",
+      "prompt": "night scene, eerie calmness, three cartoon characters sitting outside at a table, mysterious atmosphere",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00023500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00023500.jpg"
+    },
+    {
+      "timestamp": 29,
+      "description": "突然，画面切到一只猫，看它木然的表情，难道是对生活的无奈？还是对餐桌上那盘红烧鸡头的无语？",
+      "prompt": "animated cat with blank expression standing under streetlights at night, humorous contemplative mood",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00029000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00029000.jpg"
+    },
+    {
+      "timestamp": 31.5,
+      "description": "视线转到一个戴斗笠的路人，默默地推着一筐废品。似乎他和这故事有着解不开的联系，是敌是友？乌云密布。",
+      "prompt": "night scene, mysterious character with a hat pushing a cart, street, atmospheric tension, animation",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00031500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00031500.jpg"
+    },
+    {
+      "timestamp": 35,
+      "description": "猫突然瞪大了眼睛，就像意识到自己可能成了某个巨大计划中的一环。这个表情太真实，仿佛在说：我该不会摊上什么大事吧？",
+      "prompt": "cartoon cat, wide-eyed shock, street setting, night, humorous and unexpected",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00035000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00035000.jpg"
+    },
+    {
+      "timestamp": 42,
+      "description": "猫决定行动，向戴斗笠的路人走去。难道它知道些什么？还是被剧情推动着做出勇敢的决定？",
+      "prompt": "night scene, cartoon cat walking determinedly towards mysterious figure, suspenseful atmosphere",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00042000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00042000.jpg"
+    },
+    {
+      "timestamp": 56.5,
+      "description": "在迷雾般的气氛中，猫闭上了眼睛，似乎在做一个重要的决定。紧张中有一种莫名的喜感。",
+      "prompt": "mysterious night, cartoon cat with eyes closed, contemplating, humorous yet tense atmosphere",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00056500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00056500.jpg"
+    },
+    {
+      "timestamp": 67.5,
+      "description": "昏暗的灯光下，我们只能看到一只脚，一步步走向未知的深处，像是翻开了故事的下一页。",
+      "prompt": "dark and mysterious, partial view of a foot stepping forward, sense of suspense and intrigue, animation",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00067500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00067500.jpg"
+    },
+    {
+      "timestamp": 84.5,
+      "description": "那只猫被困住了，被按住的时候面露惊恐，仿佛心里在呐喊：这不可能是我的命运！",
+      "prompt": "animated cat, cartoon style, panic expression, trapped, sense of urgency and humor",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00084500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00084500.jpg"
+    },
+    {
+      "timestamp": 101,
+      "description": "回到餐馆，鸡头哥喝了一口饮料，神情放松。然而，外面的世界可没那么简单。",
+      "prompt": "cartoon chicken sitting at restaurant table, relaxed and drinking, humorous contrast with outside events",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00101000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00101000.jpg"
+    },
+    {
+      "timestamp": 126.5,
+      "description": "黑夜中，戴斗笠的路人拾起一个瓶子，仿佛在寻找什么。一切似乎预示着更大的变故将至。",
+      "prompt": "night scene, cartoon character with a hat picking up a bottle, mysterious and tense atmosphere",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00128500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00128500.jpg"
+    },
+    {
+      "timestamp": 181.5,
+      "description": "鸡头哥出现了，眼神犀利如电。那句“小伙子”显然不是在开玩笑，这场对峙意味深长。",
+      "prompt": "cartoon chicken with intense look, nighttime confrontation, dramatic and humorous mood",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00181500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00181500.jpg"
+    },
+    {
+      "timestamp": 198.5,
+      "description": "故事悬在半空，那把旧锁就像是秘密的钥匙。谁能揭开它背后的真相？此刻，碰撞和悬念成为此时此刻的主旋律。",
+      "prompt": "dark night, close-up of a hand holding an old lock, suspenseful and mysterious, animation",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00198500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00198500.jpg"
+    },
+    {
+      "timestamp": 202.5,
+      "description": "夜深人静，街道空无一人。突然，我们的主角，黄毛怪兽小帅，脚步匆匆地出现。他的脸上写满了神秘，仿佛正在策划一个天大的秘密。",
+      "prompt": "A dimly lit urban street at night, with an air of mystery and anticipation, featuring a large humanoid creature with yellow fur, walking hurriedly.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00202500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00202500.jpg"
+    },
+    {
+      "timestamp": 205,
+      "description": "就在这时，小帅迎面撞上了一个戴斗笠的灰色家伙。两人面面相觑，气氛瞬间尴尬。小帅手里的冰淇淋差点砸到对方的脸，仿佛在说：“要不要一起吃一口？”",
+      "prompt": "A comical encounter on a dark street between a large yellow creature holding ice cream and a surprised gray character wearing a straw hat.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00205000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00205000.jpg"
+    },
+    {
+      "timestamp": 207,
+      "description": "小帅仰头长叹一声，似乎在为自己的失误感到懊悔：“怎么每次出门都能遇到这种事？”",
+      "prompt": "A frustrated large yellow creature looking upwards in exasperation on a quiet street at night.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00207000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00207000.jpg"
+    },
+    {
+      "timestamp": 210,
+      "description": "为了缓解尴尬，小帅挠了挠自己的胳膊，仿佛在思考人生的意义，或者至少是这场偶遇的意义。",
+      "prompt": "A large yellow creature scratching its arm thoughtfully, pondering an awkward encounter on a dimly lit street.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00210000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00210000.jpg"
+    },
+    {
+      "timestamp": 212,
+      "description": "灰色家伙转过头，一脸惊恐：“这家伙不会是想打我吧？”他的眼神里充满了不安，仿佛在等待小帅下一步的动作。",
+      "prompt": "A nervous gray character with wide eyes, turning to look at a large yellow creature on a dark street.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00212000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00212000.jpg"
+    },
+    {
+      "timestamp": 214,
+      "description": "小帅依然站在那里，仿佛是在思考该如何化解这场误会。他的背影显得有些无奈。",
+      "prompt": "A large yellow creature standing with a resigned posture, contemplating a misunderstanding on a quiet street at night.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00214000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00214000.jpg"
+    },
+    {
+      "timestamp": 219,
+      "description": "灰色家伙一脸崩溃，双手攥紧，仿佛在祈祷：“大哥，放我一马吧，我只是路过。”",
+      "prompt": "A desperate gray character with clasped hands, pleading for understanding in a tense encounter on a dark street.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00219000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00219000.jpg"
+    },
+    {
+      "timestamp": 233,
+      "description": "镜头转向一个红冠鸡头角色，他似乎是看透了一切，露出一副“我就知道会这样”的表情。",
+      "prompt": "A red-crested rooster-headed character observing the scene with a knowing expression, as if expecting such events.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00233000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00233000.jpg"
+    },
+    {
+      "timestamp": 237.5,
+      "description": "小帅终于露出无奈的神情，额头上长出独角，仿佛在说：“今天怎么这么倒霉？”",
+      "prompt": "A large yellow creature with a unicorn horn appearing on its forehead, expressing frustration and resignation.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00237500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00237500.jpg"
+    },
+    {
+      "timestamp": 242.5,
+      "description": "灰色家伙合掌拜谢，心里默念：“天佑我，终于化险为夷。”他的表情充满了感激与轻松。",
+      "prompt": "A relieved gray character with closed eyes and clasped hands, expressing gratitude after a tense encounter.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00242500.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00242500.jpg"
+    },
+    {
+      "timestamp": 245,
+      "description": "画面渐暗，三个字母映入眼帘：TNE END。故事在一片宁静中结束。",
+      "prompt": "A simple, dark screen with the words 'TNE END' appearing, signaling the conclusion of the story.",
+      "image_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00245000.jpg",
+      "img_path": "F:/Tools/Craft Narrator Studio/Projects/仿佛\\.analysis_data\\frames\\keyframe_00245000.jpg"
+    }
+  ]
+}
